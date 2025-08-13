@@ -1,0 +1,1 @@
+export const parseField = (field: string | any) => typeof field === 'string' ? JSON.parse(field) : field;
